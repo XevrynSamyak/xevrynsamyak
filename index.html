@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>HS-1 Café — The Balanced Menu</title>
+<title>Hungry Soul Café — The Balanced Menu</title>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f6f2e7;--surface:#fff;--text:#16281c;--muted:#5d6e61;--accent:#2f7a45;--accent2:#d4b25a;--accent-text:#fff;--line:#dfe5d3;--hero1:#08190f;--hero2:#1d4a2c;--hero-text:#f4efe0;--shadow:0 10px 30px rgba(20,50,30,.12);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -247,7 +247,7 @@ function nm(id){return MENU.filter(function(m){return m.id===id;})[0];}
 
 function Nav(p){var o=useState(false),op=o[0],setO=o[1];
  var L=[["about","About"],["menu","Menu"],["plate","Plate Builder"],["nutrition","Nutrition"],["allergens","Allergens"],["faq","FAQ"],["visit","Visit"]];
- return h("nav",null,h("div",{className:"wrap"},h("span",{className:"logo"},"🌿 HS-1 ",h("em",null,"Café")),
+ return h("nav",null,h("div",{className:"wrap"},h("span",{className:"logo"},"🌿 Hungry Soul ",h("em",null,"Café")),
   h("div",{className:"navr"},L.map(function(x){return h("a",{key:x[0],href:"#"+x[0],className:"l"},x[1]);}),h("button",{className:"btn sm",onClick:p.open},"Tray "+p.n),h("button",{className:"burger","aria-label":"Open menu",onClick:function(){setO(!op);}},op?"✕":"☰"))),
   op?h("div",{className:"mob"},L.map(function(x){return h("a",{key:x[0],href:"#"+x[0],onClick:function(){setO(false);}},x[1]);})):null);}
 
@@ -328,7 +328,7 @@ function About(){
  return h("section",{id:"about"},h("div",{className:"wrap"},
   h("div",{className:"about"},
    h("div",null,h("div",{className:"eyebrow"},"Our story"),h("h2",null,"Food that ",h("em",null,"cares for you")),
-    h("p",null,"HS-1 Café is built on a simple idea: good food should come with good information. Every dish on The Balanced Menu shows its calories, protein, carbs, fat and allergens, so you can choose with confidence."),
+    h("p",null,"Hungry Soul Café is built on a simple idea: good food should come with good information. Every dish on The Balanced Menu shows its calories, protein, carbs, fat and allergens, so you can choose with confidence."),
     h("p",null,"Fresh ingredients, balanced plates and clear labels. That is what we mean by Good Food, Greater Care."),h("a",{href:"#menu",className:"btn",style:{marginTop:8}},"Explore the menu")),
    h("div",{className:"trio"},[3,5,1].map(function(n){return h("img",{key:n,src:PHOTO[n],alt:nm(n).name});}))),
   h("div",{className:"pillars"},[["💚","Eat Well","Balanced, nutritious dishes made with whole ingredients."],["🍃","Live Healthy","Clear nutrition estimates so you can match meals to your day."],["⭐","Choose Smart","Allergen awareness and transparent verification on every dish."]].map(function(x){return h("div",{key:x[1],className:"box"},h("div",{className:"em"},x[0]),h("h3",null,x[1]),h("p",null,x[2]));}))));}
@@ -352,9 +352,9 @@ function Visit(){
     h("button",{className:"btn",type:"submit"},"Request a table"))))));}
 
 function Foot(){
- return h("footer",null,h("div",{className:"wrap"},h("div",{className:"logo",style:{textTransform:"none",letterSpacing:0,fontSize:"1.5rem"}},"🌿 HS-1 Café"),h("p",null,"Healthy today, stronger tomorrow"),
+ return h("footer",null,h("div",{className:"wrap"},h("div",{className:"logo",style:{textTransform:"none",letterSpacing:0,fontSize:"1.5rem"}},"🌿 Hungry Soul Café"),h("p",null,"Healthy today, stronger tomorrow"),
   h("div",{className:"fl",style:{justifyContent:"center",textTransform:"none",letterSpacing:0}},[["about","About"],["menu","Menu"],["nutrition","Nutrition"],["allergens","Allergens"],["faq","FAQ"],["visit","Visit"]].map(function(x){return h("a",{key:x[0],href:"#"+x[0]},x[1]);})),
-  h("p",{style:{textTransform:"none",letterSpacing:0,fontSize:".75rem",marginTop:16}},"Nutrition values are estimates. Allergen details can change; please verify with our team. © 2026 HS-1 Café")));}
+  h("p",{style:{textTransform:"none",letterSpacing:0,fontSize:".75rem",marginTop:16}},"Nutrition values are estimates. Allergen details can change; please verify with our team. © 2026 Hungry Soul Café")));}
 
 function Tray(p){
  var T={kcal:0,p:0,c:0,f:0};p.cart.forEach(function(l){var m=nm(l.id);T.kcal+=m.kcal*l.qty;T.p+=m.p*l.qty;T.c+=m.c*l.qty;T.f+=m.f*l.qty;});
