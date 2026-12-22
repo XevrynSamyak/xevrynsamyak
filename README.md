@@ -2,7 +2,7 @@
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/hero-dark-still.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-light-still.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Samyak Jain, in huge letters, with a coloured glass tesseract turning through them.">
+  <img src="assets/hero-light.svg" width="70%" alt="Samyak Jain, in huge letters, with a coloured glass tesseract turning through them.">
 </picture>
 
 ## Learning loud, building quiet.
