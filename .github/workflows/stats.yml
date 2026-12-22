@@ -1,7 +1,7 @@
 name: Refresh stats
 on:
   schedule:
-    - cron: "17 20 * * *" # 01:47 in India
+    - cron: "17 * * * *" # every hour
   workflow_dispatch:
 permissions:
   contents: write
@@ -16,11 +16,11 @@ jobs:
           # would be too low, so the job leaves the current cards alone.
           GH_TOKEN: ${{ secrets.STATS_TOKEN }}
         run: |
-          if [ -z "$GH_TOKEN" ]; then echo "::notice::Add a STATS_TOKEN secret to turn on daily updates"; exit 0; fi
+          if [ -z "$GH_TOKEN" ]; then echo "::notice::Add a STATS_TOKEN secret to turn on hourly updates"; exit 0; fi
           python3 assets/stats.py
       - name: Save them
         run: |
           git add assets/*.svg
           git diff --cached --quiet && exit 0
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Refresh stats"
-          git push
+          git pull -q --rebase && git push

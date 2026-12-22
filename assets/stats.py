@@ -32,7 +32,7 @@ BOXES = [item.strip(" |/\n").rsplit(None, 1) for item in STACK.split(",")]
 HISTORY = """history(first: 100, after: %s) { pageInfo { hasNextPage endCursor }
   nodes { oid authoredDate author { name user { login } } } }"""
 REPOS = """{ user(login: "%s") { repositories(first: 100, ownerAffiliations: OWNER, isFork: false) { nodes {
-  name languages(first: 20) { edges { size node { name } } }
+  name isPrivate languages(first: 20) { edges { size node { name } } }
   defaultBranchRef { target { ... on Commit { %s } } } } } } }""" % (LOGIN, HISTORY % "null")
 MORE = """{ repository(owner: "%s", name: "%s") { defaultBranchRef { target { ... on Commit { %s } } } } }"""
 
@@ -50,7 +50,10 @@ def ask(query, token):
 def fetch(token):
     """-> ({commit id: day}, {commit id: repo}, {language: bytes})"""
     days, where, langs = {}, {}, collections.Counter()
-    for repo in ask(REPOS, token)["user"]["repositories"]["nodes"]:
+    repos = ask(REPOS, token)["user"]["repositories"]["nodes"]
+    if not any(repo["isPrivate"] for repo in repos):
+        sys.exit("This token can't see private repos, so the numbers would be too low. Nothing was changed.")
+    for repo in repos:
         if repo["name"] not in NOT_LANGUAGES:
             for e in repo["languages"]["edges"]:
                 langs[e["node"]["name"]] += e["size"]
