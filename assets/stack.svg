@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 170"><style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}</style>
+<rect x="0.0" y="0" width="70.1" height="50" rx="6" fill="#e0479e"/><text x="35.0" y="33.8" font-size="25" font-weight="700" text-anchor="middle" fill="#0a0d1f">C</text>
+<rect x="80.1" y="0" width="142.6" height="50" rx="6" fill="#3b82f6"/><text x="151.4" y="33.8" font-size="25" font-weight="700" text-anchor="middle" fill="#0a0d1f">Python</text>
+<rect x="232.6" y="0" width="200.6" height="50" rx="6" fill="#f0652f"/><text x="332.9" y="33.8" font-size="25" font-weight="700" text-anchor="middle" fill="#0a0d1f">TypeScript</text>
+<rect x="443.2" y="0" width="200.6" height="50" rx="6" fill="#c29200"/><text x="543.5" y="33.8" font-size="25" font-weight="700" text-anchor="middle" fill="#0a0d1f">JavaScript</text>
+<rect x="653.8" y="0" width="113.6" height="50" rx="6" fill="#0ea37a"/><text x="710.6" y="33.8" font-size="25" font-weight="700" text-anchor="middle" fill="#0a0d1f">HTML</text>
+<rect x="777.4" y="0" width="99.1" height="50" rx="6" fill="#8b5cf6"/><text x="826.9" y="33.8" font-size="25" font-weight="700" text-anchor="middle" fill="#0a0d1f">CSS</text>
+<rect x="886.4" y="0" width="113.6" height="50" rx="6" fill="#12a8d8"/><text x="943.2" y="33.8" font-size="25" font-weight="700" text-anchor="middle" fill="#0a0d1f">GLSL</text>
+<rect x="0.0" y="60" width="136.6" height="50" rx="6" fill="#5ce1ff"/><text x="68.3" y="93.8" font-size="25" font-weight="700" text-anchor="middle" fill="#0a0d1f">React</text>
+<rect x="146.6" y="60" width="165.6" height="50" rx="6" fill="#566076"/><text x="229.4" y="93.8" font-size="25" font-weight="700" text-anchor="middle" fill="#ffffff">Next.js</text>
+<rect x="322.2" y="60" width="122.1" height="50" rx="6" fill="#c9a7ff"/><text x="383.2" y="93.8" font-size="25" font-weight="700" text-anchor="middle" fill="#0a0d1f">Vite</text>
+<rect x="454.2" y="60" width="180.1" height="50" rx="6" fill="#c6f135"/><text x="544.3" y="93.8" font-size="25" font-weight="700" text-anchor="middle" fill="#0a0d1f">Three.js</text>
+<rect x="644.3" y="60" width="180.1" height="50" rx="6" fill="#0b7f8a"/><text x="734.4" y="93.8" font-size="25" font-weight="700" text-anchor="middle" fill="#ffffff">Tailwind</text>
+<rect x="834.4" y="60" width="165.6" height="50" rx="6" fill="#0a7d4f"/><text x="917.2" y="93.8" font-size="25" font-weight="700" text-anchor="middle" fill="#ffffff">FastAPI</text>
+<rect x="0.0" y="120" width="163.2" height="50" rx="6" fill="#6cc24a"/><text x="81.6" y="153.8" font-size="25" font-weight="700" text-anchor="middle" fill="#0a0d1f">MongoDB</text>
+<rect x="173.2" y="120" width="163.2" height="50" rx="6" fill="#d3202f"/><text x="254.8" y="153.8" font-size="25" font-weight="700" text-anchor="middle" fill="#ffffff">PyTorch</text>
+<rect x="346.3" y="120" width="134.2" height="50" rx="6" fill="#8fa3ff"/><text x="413.4" y="153.8" font-size="25" font-weight="700" text-anchor="middle" fill="#0a0d1f">NumPy</text>
+<rect x="490.5" y="120" width="235.7" height="50" rx="6" fill="#ffb03b"/><text x="608.3" y="153.8" font-size="25" font-weight="700" text-anchor="middle" fill="#0a0d1f">scikit-learn</text>
+<rect x="736.2" y="120" width="105.2" height="50" rx="6" fill="#a3154f"/><text x="788.8" y="153.8" font-size="25" font-weight="700" text-anchor="middle" fill="#ffffff">Git</text>
+<rect x="851.3" y="120" width="148.7" height="50" rx="6" fill="#9db4ce"/><text x="925.7" y="153.8" font-size="25" font-weight="700" text-anchor="middle" fill="#0a0d1f">Vercel</text>
+</svg>

@@ -1,0 +1,26 @@
+name: Refresh stats
+on:
+  schedule:
+    - cron: "17 20 * * *" # 01:47 in India
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Redraw the cards
+        env:
+          # A read-only token that can see private repos. Without it the numbers
+          # would be too low, so the job leaves the current cards alone.
+          GH_TOKEN: ${{ secrets.STATS_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then echo "::notice::Add a STATS_TOKEN secret to turn on daily updates"; exit 0; fi
+          python3 assets/stats.py
+      - name: Save them
+        run: |
+          git add assets/*.svg
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Refresh stats"
+          git push
