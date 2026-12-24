@@ -7,7 +7,8 @@
 
 ## Learning loud, building quiet.
 
-I'm a computer science student at UPES, Dehradun. Where curiosity meets code, ideas take shape.
+I'm a Computer Science student at UPES, Dehradun. Exploring ideas, experimenting with technology, and turning curiosity into things that work.
+
 That shape is a tesseract, a cube with a fourth dimension. [A C program in this repo](assets/tesseract.c) draws it.
 
 ## Tech stack
