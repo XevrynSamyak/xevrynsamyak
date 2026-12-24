@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 308"><style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}</style>
-<path fill="#3b82f6" d="M22.0 0H343.8L321.8 64H0.0z"/>
-<path fill="#3b82f6" d="M12 113h12l-12 34h-12z"/><text x="36" y="146" font-size="46" font-weight="700" letter-spacing="-1.5" fill="#f0f6fc">42%</text><text x="37" y="180" font-size="25" fill="#9198a1">Python</text>
-<path fill="#f0652f" d="M348.8 0H605.6L583.6 64H326.8z"/>
+<path fill="#3b82f6" d="M22.0 0H314.5L292.5 64H0.0z"/>
+<path fill="#3b82f6" d="M12 113h12l-12 34h-12z"/><text x="36" y="146" font-size="46" font-weight="700" letter-spacing="-1.5" fill="#f0f6fc">38%</text><text x="37" y="180" font-size="25" fill="#9198a1">Python</text>
+<path fill="#f0652f" d="M319.5 0H576.0L554.0 64H297.5z"/>
 <path fill="#f0652f" d="M284 113h12l-12 34h-12z"/><text x="308" y="146" font-size="46" font-weight="700" letter-spacing="-1.5" fill="#f0f6fc">34%</text><text x="309" y="180" font-size="25" fill="#9198a1">TypeScript</text>
-<path fill="#8b5cf6" d="M610.6 0H682.9L660.9 64H588.6z"/>
-<path fill="#8b5cf6" d="M556 113h12l-12 34h-12z"/><text x="580" y="146" font-size="46" font-weight="700" letter-spacing="-1.5" fill="#f0f6fc">10%</text><text x="581" y="180" font-size="25" fill="#9198a1">CSS</text>
-<path fill="#e0479e" d="M687.9 0H727.9L705.9 64H665.9z"/>
-<path fill="#e0479e" d="M12 217h12l-12 34h-12z"/><text x="36" y="250" font-size="46" font-weight="700" letter-spacing="-1.5" fill="#f0f6fc">6%</text><text x="37" y="284" font-size="25" fill="#9198a1">C</text>
-<path fill="#c29200" d="M732.9 0H762.8L740.8 64H710.9z"/>
-<path fill="#c29200" d="M284 217h12l-12 34h-12z"/><text x="308" y="250" font-size="46" font-weight="700" letter-spacing="-1.5" fill="#f0f6fc">4%</text><text x="309" y="284" font-size="25" fill="#9198a1">JavaScript</text>
-<path fill="#0ea37a" d="M767.8 0H793.4L771.4 64H745.8z"/>
+<path fill="#8b5cf6" d="M581.0 0H658.4L636.4 64H559.0z"/>
+<path fill="#8b5cf6" d="M556 113h12l-12 34h-12z"/><text x="580" y="146" font-size="46" font-weight="700" letter-spacing="-1.5" fill="#f0f6fc">11%</text><text x="581" y="180" font-size="25" fill="#9198a1">CSS</text>
+<path fill="#c29200" d="M663.4 0H724.7L702.7 64H641.4z"/>
+<path fill="#c29200" d="M12 217h12l-12 34h-12z"/><text x="36" y="250" font-size="46" font-weight="700" letter-spacing="-1.5" fill="#f0f6fc">9%</text><text x="37" y="284" font-size="25" fill="#9198a1">JavaScript</text>
+<path fill="#e0479e" d="M729.7 0H766.2L744.2 64H707.7z"/>
+<path fill="#e0479e" d="M284 217h12l-12 34h-12z"/><text x="308" y="250" font-size="46" font-weight="700" letter-spacing="-1.5" fill="#f0f6fc">5%</text><text x="309" y="284" font-size="25" fill="#9198a1">C</text>
+<path fill="#0ea37a" d="M771.2 0H794.5L772.5 64H749.2z"/>
 <path fill="#0ea37a" d="M556 217h12l-12 34h-12z"/><text x="580" y="250" font-size="46" font-weight="700" letter-spacing="-1.5" fill="#f0f6fc">4%</text><text x="581" y="284" font-size="25" fill="#9198a1">HTML</text>
 </svg>
