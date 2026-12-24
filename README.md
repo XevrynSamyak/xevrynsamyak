@@ -7,7 +7,7 @@
 
 ## Learning loud, building quiet.
 
-I'm a first-year computer science student at UPES, Dehradun. I learn by finishing things: websites, terminal tools, and a lot of C.
+I'm a computer science student at UPES, Dehradun. I learn by finishing things: websites, terminal tools, and a lot of C.
 
 That shape is a tesseract, a cube with a fourth dimension. [A C program in this repo](assets/tesseract.c) draws it.
 
